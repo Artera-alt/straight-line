@@ -1,0 +1,44 @@
+﻿@model Блог_Уч.практик.Models.Article
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<article class="full-article">
+    <div class="news-meta">
+        @(Model.Category?.Name ?? "Новости") • @Model.PublishedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm")
+    </div>
+    <h1 class="article-h1">@Model.Title</h1>
+
+    @if (!string.IsNullOrEmpty(Model.Lead))
+    {
+        <p class="article-lead">@Model.Lead</p>
+    }
+
+    <div class="article-body">
+        @Html.Raw(Model.Content.Replace("\n", "<br/>"))
+    </div>
+</article>
+
+<section class="comments-section">
+    <h3>Комментарии (@Model.Comments.Count)</h3>
+
+    <form asp-action="AddComment" method="post" class="comment-form">
+        <input type="hidden" name="articleId" value="@Model.Id" />
+        <input type="text" name="authorName" placeholder="Ваше имя" required />
+        <textarea name="text" rows="3" placeholder="Ваш комментарий..." required></textarea>
+        <button type="submit" class="btn-primary">Отправить комментарий</button>
+    </form>
+
+    <div class="comments-list">
+        @foreach (var c in Model.Comments)
+        {
+            <div class="comment-item">
+                <div class="comment-header">
+                    <strong>@c.AuthorName</strong>
+                    <span>@c.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</span>
+                </div>
+                <p>@c.Text</p>
+            </div>
+        }
+    </div>
+</section>

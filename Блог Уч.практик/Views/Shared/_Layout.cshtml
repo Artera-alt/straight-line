@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] — Прямая Речь</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="news-container">
+        <header class="portal-header">
+            <div class="top-bar">
+                <span>@DateTime.Now.ToString("dd MMMM yyyy")</span>
+                <div>
+                    @if (User.Identity != null && User.Identity.IsAuthenticated)
+                    {
+                        <a asp-controller="Admin" asp-action="Index" class="admin-link">Админ-панель</a>
+                        <span> | </span>
+                        <a asp-controller="Account" asp-action="Logout">Выйти (@User.Identity.Name)</a>
+                    }
+                    else
+                    {
+                        <a asp-controller="Account" asp-action="Login">Вход для редакции</a>
+                    }
+                </div>
+            </div>
+
+            <a asp-controller="Home" asp-action="Index" class="logo-link">
+                <h1>— ПРЯМАЯ РЕЧЬ</h1>
+            </a>
+            <p class="subtitle">Информационно-аналитическое издание</p>
+
+            <nav class="categories-nav">
+                <a asp-controller="Home" asp-action="Index">Все новости</a>
+                <a asp-controller="Home" asp-action="Index" asp-route-category="politics">Политика</a>
+                <a asp-controller="Home" asp-action="Index" asp-route-category="economics">Экономика</a>
+                <a asp-controller="Home" asp-action="Index" asp-route-category="society">Общество</a>
+                <a asp-controller="Home" asp-action="Index" asp-route-category="direct-speech" class="nav-highlight">Прямая речь</a>
+            </nav>
+
+            <form asp-controller="Home" asp-action="Index" method="get" class="search-form">
+                <input type="text" name="search" value="@ViewData["SearchQuery"]" placeholder="Поиск по заголовкам и статьям..." />
+                <button type="submit">Найти</button>
+            </form>
+        </header>
+
+        <main role="main">
+            @RenderBody()
+        </main>
+
+        <footer class="portal-footer">
+            <div>© @DateTime.Now.Year «Прямая Речь»</div>
+            <div><a asp-controller="Home" asp-action="Privacy">Правила использования и конфиденциальность</a></div>
+        </footer>
+    </div>
+</body>
+</html>

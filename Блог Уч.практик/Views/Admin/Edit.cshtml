@@ -1,0 +1,28 @@
+﻿@model Блог_Уч.практик.Models.Article
+@{
+    ViewData["Title"] = "Редактирование публикации";
+}
+
+<h2>Редактирование публикации</h2>
+
+<form asp-action="Edit" method="post" class="admin-form">
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="PublishedAt" />
+
+    <label>Рубрика</label>
+    <select asp-for="CategoryId" asp-items="ViewBag.Categories"></select>
+
+    <label>Заголовок</label>
+    <input asp-for="Title" required />
+
+    <label>Краткий лид (подводка)</label>
+    <textarea asp-for="Lead" rows="2"></textarea>
+
+    <label>Полный текст статьи</label>
+    <textarea asp-for="Content" rows="10" required></textarea>
+
+    <div style="display: flex; gap: 1rem; align-items: center; margin-top: 0.5rem;">
+        <button type="submit" class="btn-primary">Сохранить изменения</button>
+        <a asp-action="Index" style="color: #666666; text-decoration: none;">Отмена</a>
+    </div>
+</form>

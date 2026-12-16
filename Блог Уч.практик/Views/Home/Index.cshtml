@@ -1,0 +1,31 @@
+﻿@model IEnumerable<Блог_Уч.практик.Models.Article>
+@{
+    ViewData["Title"] = ViewData["PageHeading"];
+}
+
+<h2 class="section-heading">@ViewData["PageHeading"]</h2>
+
+@if (!Model.Any())
+{
+    <p class="empty-msg">Материалы не найдены.</p>
+}
+else
+{
+    <ul class="news-list">
+        @foreach (var item in Model)
+        {
+            <li>
+                <span class="news-meta">
+                    @(item.Category?.Name ?? "Новости") • @item.PublishedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm") • Комментариев: @item.Comments.Count
+                </span>
+                <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id" class="news-title">
+                    @item.Title
+                </a>
+                @if (!string.IsNullOrEmpty(item.Lead))
+                {
+                    <p>@item.Lead</p>
+                }
+            </li>
+        }
+    </ul>
+}

@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Вход в редакцию";
+}
+
+<div class="auth-box">
+    <h2>Вход для редакции</h2>
+    @if (ViewBag.Error != null)
+    {
+        <p class="error-msg">@ViewBag.Error</p>
+    }
+    <form asp-action="Login" method="post" class="admin-form">
+        <label>Логин</label>
+        <input type="text" name="login" required />
+        <label>Пароль</label>
+        <input type="password" name="password" required />
+        <button type="submit" class="btn-primary">Войти</button>
+    </form>
+</div>

@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Блог_Уч.практик.Models.Article>
+@{
+    ViewData["Title"] = "Админ-панель";
+}
+
+<div class="admin-header">
+    <h2>Управление публикациями</h2>
+    <a asp-action="Create" class="btn-primary">+ Добавить статью</a>
+</div>
+
+<table class="admin-table">
+    <thead>
+        <tr>
+            <th>Дата</th>
+            <th>Рубрика</th>
+            <th>Заголовок</th>
+            <th>Действия</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.PublishedAt.ToLocalTime().ToString("dd.MM.yyyy")</td>
+                <td>@item.Category?.Name</td>
+                <td>@item.Title</td>
+                <td class="actions-cell">
+                    <a asp-action="Edit" asp-route-id="@item.Id">Изменить</a>
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display:inline;" onsubmit="return confirm('Удалить статью?');">
+                        <button type="submit" class="btn-delete">Удалить</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

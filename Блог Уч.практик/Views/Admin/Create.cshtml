@@ -1,0 +1,21 @@
+﻿@model Блог_Уч.практик.Models.Article
+@{
+    ViewData["Title"] = "Новая публикация";
+}
+
+<h2>Новая публикация</h2>
+<form asp-action="Create" method="post" class="admin-form">
+    <label>Рубрика</label>
+    <select asp-for="CategoryId" asp-items="ViewBag.Categories"></select>
+
+    <label>Заголовок</label>
+    <input asp-for="Title" required />
+
+    <label>Краткий лид (подводка)</label>
+    <textarea asp-for="Lead" rows="2"></textarea>
+
+    <label>Полный текст статьи</label>
+    <textarea asp-for="Content" rows="10" required></textarea>
+
+    <button type="submit" class="btn-primary">Опубликовать</button>
+</form>

@@ -1,0 +1,82 @@
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\appsettings.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Блог Уч.практик.staticwebassets.runtime.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Блог Уч.практик.exe
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Блог Уч.практик.deps.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Блог Уч.практик.runtimeconfig.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Блог Уч.практик.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Блог Уч.практик.pdb
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Threading.Channels.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\System.Threading.RateLimiting.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.csproj.AssemblyReference.cache
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.AssemblyInfoInputs.cache
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.AssemblyInfo.cs
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.csproj.CoreCompileInputs.cache
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.RazorAssemblyInfo.cache
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.RazorAssemblyInfo.cs
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.sourcelink.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets\msbuild.Блог Уч.практик.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets\msbuild.build.Блог Уч.практик.props
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Блог Уч.практик.props
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Блог Уч.практик.props
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\scopedcss\bundle\Блог Уч.практик.styles.css
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\scopedcss\projectbundle\Блог Уч.практик.bundle.scp.css
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч..60191146.Up2Date
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\refint\Блог Уч.практик.dll
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.pdb
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.genruntimeconfig.cache
+C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\ref\Блог Уч.практик.dll
