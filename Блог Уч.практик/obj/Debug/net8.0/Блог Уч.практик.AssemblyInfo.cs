@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Блог Уч.практик")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eec9aa3c203e73c138d149a7700fcddb23f4d204")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd226e6250284c302415f5ffd438e2fcacd60078")]
 [assembly: System.Reflection.AssemblyProductAttribute("Блог Уч.практик")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Блог Уч.практик")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

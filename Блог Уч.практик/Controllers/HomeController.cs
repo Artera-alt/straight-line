@@ -6,58 +6,51 @@ namespace Блог_Уч.практик.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly NewsRepository _repo;
+        private readonly ArticleRepository _articleRepo;
+        private readonly CategoryRepository _categoryRepo;
+        private readonly CommentRepository _commentRepo;
 
-        public HomeController(NewsRepository repo)
+        public HomeController(
+            ArticleRepository articleRepo,
+            CategoryRepository categoryRepo,
+            CommentRepository commentRepo)
         {
-            _repo = repo;
+            _articleRepo = articleRepo;
+            _categoryRepo = categoryRepo;
+            _commentRepo = commentRepo;
         }
 
         public async Task<IActionResult> Index(string? category, string? search)
         {
-            if (!string.IsNullOrEmpty(category))
-            {
-                var catName = await _repo.GetCategoryNameBySlugAsync(category);
-                ViewData["PageHeading"] = catName ?? "Рубрика";
-            }
-            else if (!string.IsNullOrWhiteSpace(search))
-            {
-                ViewData["PageHeading"] = $"Результаты поиска: «{search}»";
-            }
-            else
-            {
-                ViewData["PageHeading"] = "Картина дня";
-            }
+            var articles = await _articleRepo.GetArticlesAsync(category, search);
+            ViewBag.Categories = await _categoryRepo.GetAllCategoriesAsync();
 
-            ViewData["SearchQuery"] = search;
-            var articles = await _repo.GetArticlesAsync(category, search);
+            if (!string.IsNullOrEmpty(category))
+                ViewData["Title"] = await _categoryRepo.GetCategoryNameBySlugAsync(category) ?? "Новости";
+            else
+                ViewData["Title"] = "Картина дня";
+
             return View(articles);
         }
 
         public async Task<IActionResult> Details(int id)
         {
-            var article = await _repo.GetArticleByIdAsync(id);
+            var article = await _articleRepo.GetArticleByIdAsync(id);
             if (article == null) return NotFound();
 
+            ViewBag.Categories = await _categoryRepo.GetAllCategoriesAsync();
             return View(article);
         }
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> AddComment(int articleId, string authorName, string text)
+        public async Task<IActionResult> AddComment(Comment comment)
         {
-            if (!string.IsNullOrWhiteSpace(authorName) && !string.IsNullOrWhiteSpace(text))
+            if (ModelState.IsValid)
             {
-                await _repo.AddCommentAsync(new Comment
-                {
-                    ArticleId = articleId,
-                    AuthorName = authorName.Trim(),
-                    Text = text.Trim()
-                });
+                await _commentRepo.AddCommentAsync(comment);
             }
-            return RedirectToAction(nameof(Details), new { id = articleId });
+            return RedirectToAction(nameof(Details), new { id = comment.ArticleId });
         }
-
-        public IActionResult Privacy() => View();
     }
 }

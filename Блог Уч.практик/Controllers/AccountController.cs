@@ -1,45 +1,47 @@
-﻿using Microsoft.AspNetCore.Authentication;
+﻿using System.Security.Claims;
+using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Mvc;
-using System.Security.Claims;
 using Блог_Уч.практик.Data;
 
 namespace Блог_Уч.практик.Controllers
 {
     public class AccountController : Controller
     {
-        private readonly NewsRepository _repo;
+        private readonly CustomerRepository _customerRepo;
 
-        public AccountController(NewsRepository repo)
+        public AccountController(CustomerRepository customerRepo)
         {
-            _repo = repo;
+            _customerRepo = customerRepo;
         }
 
         [HttpGet]
         public IActionResult Login() => View();
 
         [HttpPost]
+        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Login(string login, string password)
         {
-            var user = await _repo.ValidateUserAsync(login, password);
-            if (user != null)
+            var user = await _customerRepo.ValidateUserAsync(login, password);
+            if (user == null)
             {
-                var claims = new List<Claim>
-                {
-                    new Claim(ClaimTypes.Name, user.Login),
-                    new Claim(ClaimTypes.Role, user.Role)
-                };
-
-                var identity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
-                await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, new ClaimsPrincipal(identity));
-
-                return RedirectToAction("Index", "Admin");
+                ModelState.AddModelError(string.Empty, "Неверный логин или пароль");
+                return View();
             }
 
-            ViewBag.Error = "Неверный логин или пароль";
-            return View();
+            var claims = new List<Claim>
+            {
+                new Claim(ClaimTypes.Name, user.Login),
+                new Claim(ClaimTypes.Role, user.Role)
+            };
+
+            var identity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
+            await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, new ClaimsPrincipal(identity));
+
+            return RedirectToAction("Index", "Admin");
         }
 
+        [HttpPost]
         public async Task<IActionResult> Logout()
         {
             await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);

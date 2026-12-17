@@ -1,6 +1,5 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.Rendering;
 using Блог_Уч.практик.Data;
 using Блог_Уч.практик.Models;
 
@@ -9,24 +8,26 @@ namespace Блог_Уч.практик.Controllers
     [Authorize(Roles = "Admin")]
     public class AdminController : Controller
     {
-        private readonly NewsRepository _repo;
+        private readonly ArticleRepository _articleRepo;
+        private readonly CategoryRepository _categoryRepo;
 
-        public AdminController(NewsRepository repo)
+        public AdminController(
+            ArticleRepository articleRepo,
+            CategoryRepository categoryRepo)
         {
-            _repo = repo;
+            _articleRepo = articleRepo;
+            _categoryRepo = categoryRepo;
         }
 
         public async Task<IActionResult> Index()
         {
-            var articles = await _repo.GetArticlesAsync();
+            var articles = await _articleRepo.GetArticlesAsync();
             return View(articles);
         }
 
-        [HttpGet]
         public async Task<IActionResult> Create()
         {
-            var categories = await _repo.GetAllCategoriesAsync();
-            ViewBag.Categories = new SelectList(categories, "Id", "Name");
+            ViewBag.Categories = await _categoryRepo.GetAllCategoriesAsync();
             return View();
         }
 
@@ -34,18 +35,21 @@ namespace Блог_Уч.практик.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(Article article)
         {
-            await _repo.AddArticleAsync(article);
-            return RedirectToAction(nameof(Index));
+            if (ModelState.IsValid)
+            {
+                await _articleRepo.AddArticleAsync(article);
+                return RedirectToAction(nameof(Index));
+            }
+            ViewBag.Categories = await _categoryRepo.GetAllCategoriesAsync();
+            return View(article);
         }
 
-        [HttpGet]
         public async Task<IActionResult> Edit(int id)
         {
-            var article = await _repo.GetArticleByIdAsync(id);
+            var article = await _articleRepo.GetArticleByIdAsync(id);
             if (article == null) return NotFound();
 
-            var categories = await _repo.GetAllCategoriesAsync();
-            ViewBag.Categories = new SelectList(categories, "Id", "Name", article.CategoryId);
+            ViewBag.Categories = await _categoryRepo.GetAllCategoriesAsync();
             return View(article);
         }
 
@@ -53,15 +57,20 @@ namespace Блог_Уч.практик.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(Article article)
         {
-            await _repo.UpdateArticleAsync(article);
-            return RedirectToAction(nameof(Index));
+            if (ModelState.IsValid)
+            {
+                await _articleRepo.UpdateArticleAsync(article);
+                return RedirectToAction(nameof(Index));
+            }
+            ViewBag.Categories = await _categoryRepo.GetAllCategoriesAsync();
+            return View(article);
         }
 
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Delete(int id)
         {
-            await _repo.DeleteArticleAsync(id);
+            await _articleRepo.DeleteArticleAsync(id);
             return RedirectToAction(nameof(Index));
         }
     }

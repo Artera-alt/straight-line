@@ -5,8 +5,10 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
 
-// Регистрируем наш репозиторий вместо EF Core
-builder.Services.AddScoped<NewsRepository>();
+builder.Services.AddScoped<ArticleRepository>();
+builder.Services.AddScoped<CategoryRepository>();
+builder.Services.AddScoped<CommentRepository>();
+builder.Services.AddScoped<CustomerRepository>();
 
 builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
     .AddCookie(options =>

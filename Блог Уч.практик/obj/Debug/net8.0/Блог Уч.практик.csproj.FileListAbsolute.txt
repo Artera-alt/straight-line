@@ -63,7 +63,6 @@ C:\Users\Малая академия\source\repos\Блог Уч.практик\�
 C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.RazorAssemblyInfo.cache
 C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.RazorAssemblyInfo.cs
-C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\Блог Уч.практик.sourcelink.json
 C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Малая академия\source\repos\Блог Уч.практик\Блог Уч.практик\obj\Debug\net8.0\staticwebassets\msbuild.Блог Уч.практик.Microsoft.AspNetCore.StaticWebAssets.props
